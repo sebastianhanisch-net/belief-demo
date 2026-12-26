@@ -117,7 +117,13 @@ Eine einzige unpassende Meldung senkt P(Zielzelle) von vorhergesagten 0,90 auf 0
 * Die Grenze von rund 96 % ist kein allgemeiner Wert; sie gehört zu den Kosten oben.
 * Ein falsch angenommenes q wird nicht untersucht.
 
-Literatur (nur Titelangaben, Kurzfassungen oder Suchtreffer gesehen, vor Verwendung am Original prüfen): Åström (1965, J. Math. Anal. Appl. 10); Smallwood, Sondik (1973, Operations Research 21); Kaelbling, Littman, Cassandra (1998, Artificial Intelligence 101); Cassandra, Kaelbling, Littman (1994, AAAI; Tiger). Die Tiger-Parameter (0,85, −1, −100, +10) sind die üblichen. Schwellenregeln beim Tiger sind Lehrbuchstoff; diese Demo beansprucht nichts Neues.
+## Literatur
+
+* K. J. Åström, [Optimal control of Markov processes with incomplete state information I](https://lup.lub.lu.se/record/8867084), Journal of Mathematical Analysis and Applications 10 (1965), S. 174–205. Bei endlich vielen Schritten hängt die optimale Regel in jedem Schritt nur von den bedingten Zustandswahrscheinlichkeiten (dem Belief) und der Schrittnummer ab, und der Wert erfüllt eine Rekursion darüber (Satz 1, S. 184).
+* L. P. Kaelbling, M. L. Littman, A. R. Cassandra, [Planning and acting in partially observable stochastic domains](https://people.csail.mit.edu/lpk/papers/aij98-pomdp.pdf), Artificial Intelligence 101 (1998), S. 99–134. Abschnitt 5.1 beschreibt das Tiger-Problem mit den hier benutzten Zahlen (0,85, −1, −100, +10), Abschnitt 5.4 die Regel, zu horchen, bis eine Seite zwei Meldungen Vorsprung hat.
+* A. R. Cassandra, L. P. Kaelbling, M. L. Littman, [Acting optimally in partially observable stochastic domains](https://cdn.aaai.org/AAAI/1994/AAAI94-157.pdf), AAAI 1994: dieselbe Regel beim Tiger mit Gehörgüte 0,85.
+
+Die Schwellenregel beim Tiger ist also bekannt; diese Demo beansprucht daran nichts Neues.
 
 ## Verwandte Demos
 
